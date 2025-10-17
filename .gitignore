@@ -1,0 +1,104 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Hardhat files
+cache/
+artifacts/
+typechain-types/
+typechain/
+.openzeppelin/
+
+# Foundry files
+out/
+cache/
+broadcast/
+lib/
+
+# Truffle files
+build/
+.truffle/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vscode/settings.json
+.vscode/launch.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Coverage
+coverage/
+coverage.json
+.coverage_artifacts/
+.coverage_cache/
+.nyc_output/
+
+# Production
+dist/
+build/
+deployments/
+
+# Solidity specific
+*.sol.bak
+*.sol.orig
+*.sol.rej
+
+# Gas reports
+gas-report.txt
+gas-report.json
+
+# Test artifacts
+test-results/
+test-results.xml
+
+# Misc
+.cache/
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Python virtual environment (if using Python tools)
+venv/
+env/
+.venv/
+.env/
+
+# Backup files
+*.backup
+*.bak
+*.orig
+
+# Documentation build
+docs/_build/
+site/
+
+# Local configuration
+hardhat.config.local.js
+truffle-config.local.js
+
